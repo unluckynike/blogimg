@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 500" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+<rect width="1150" height="500" fill="white"/>
+<text x="575.0" y="44" text-anchor="middle" font-size="21" font-weight="bold" fill="#1e293b">旗舰为什么全是 MoE：总参数堆容量，激活参数省计算</text>
+<text x="575.0" y="76" text-anchor="middle" font-size="14" fill="#64748b">蓝条 = 总参数（驻留显存），绿条 = 每 token 激活参数（实际计算）。单位 B，条宽经视觉缩放</text>
+<text x="200" y="140" text-anchor="end" font-size="15.5" font-weight="bold" fill="#1e293b">Mixtral 8x7B</text>
+<text x="200" y="160" text-anchor="end" font-size="12" fill="#94a3b8">2024</text>
+<rect x="215" y="110" width="40" height="32" rx="7" fill="#93c5fd"/>
+<text x="265" y="132" font-size="13.5" fill="#1d4ed8">总 47.1B</text>
+<rect x="215" y="146" width="26" height="24" rx="6" fill="#22c55e"/>
+<text x="251" y="164" font-size="13.5" fill="#166534">激活 12.9B</text>
+<text x="200" y="228" text-anchor="end" font-size="15.5" font-weight="bold" fill="#1e293b">DeepSeek-V3</text>
+<text x="200" y="248" text-anchor="end" font-size="12" fill="#94a3b8">2024</text>
+<rect x="215" y="198" width="178" height="32" rx="7" fill="#93c5fd"/>
+<text x="403" y="220" font-size="13.5" fill="#1d4ed8">总 671B</text>
+<rect x="215" y="234" width="26" height="24" rx="6" fill="#22c55e"/>
+<text x="251" y="252" font-size="13.5" fill="#166534">激活 37B</text>
+<text x="200" y="316" text-anchor="end" font-size="15.5" font-weight="bold" fill="#1e293b">Qwen3.8-Max</text>
+<text x="200" y="336" text-anchor="end" font-size="12" fill="#94a3b8">2026</text>
+<rect x="215" y="286" width="558" height="32" rx="7" fill="#93c5fd"/>
+<text x="783" y="308" font-size="13.5" fill="#1d4ed8">总 2400B</text>
+<rect x="215" y="322" width="26" height="24" rx="6" fill="#22c55e"/>
+<text x="251" y="340" font-size="13.5" fill="#166534">激活 95B</text>
+<text x="200" y="404" text-anchor="end" font-size="15.5" font-weight="bold" fill="#1e293b">Kimi K3</text>
+<text x="200" y="424" text-anchor="end" font-size="12" fill="#94a3b8">2026</text>
+<rect x="215" y="374" width="646" height="32" rx="7" fill="#93c5fd"/>
+<text x="871" y="396" font-size="13.5" fill="#1d4ed8">总 2800B</text>
+<rect x="215" y="410" width="26" height="24" rx="6" fill="#22c55e"/>
+<text x="251" y="428" font-size="13.5" fill="#166534">激活 32B</text>
+<rect x="215" y="472" width="880" height="104" rx="10" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="575.0" y="508" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#713f12">代价：全部专家都得驻留显存——671B 的模型哪怕每 token 只算 37B，</text>
+<text x="575.0" y="532" text-anchor="middle" font-size="14.5" fill="#713f12">也得先装下 671B 的权重（FP8 也要约 700GB）。省的是计算，不是显存</text>
+</svg>
