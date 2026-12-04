@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 470">
+<defs><marker id="d" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L9 3.5 L0 7 z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="470" fill="white"/>
+<text x="575" y="44" text-anchor="middle" font-size="21" font-weight="bold" fill="#1e293b">决策模型的三种输出类型（Jev 接口）</text>
+<rect x="465" y="66" width="220" height="60" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.8"/>
+<text x="575" y="92" text-anchor="middle" font-size="15" font-weight="bold" fill="#334155">输入</text>
+<text x="575" y="112" text-anchor="middle" font-size="12.5" fill="#64748b">问题 / 待判断项</text>
+<line x1="575" y1="126" x2="575" y2="148" stroke="#64748b" stroke-width="1.8" marker-end="url(#d)"/>
+<rect x="340" y="152" width="470" height="60" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8"/>
+<text x="575" y="178" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a5f">编码器 + 决策头</text>
+<text x="575" y="198" text-anchor="middle" font-size="12.5" fill="#64748b">编码器编码文本 · 决策头给候选打概率</text>
+<line x1="575" y1="212" x2="575" y2="234" stroke="#64748b" stroke-width="1.8" marker-end="url(#d)"/>
+<rect x="90" y="238" width="310" height="74" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.8"/>
+<text x="245" y="270" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">choice 选择</text>
+<text x="245" y="296" text-anchor="middle" font-size="13" fill="#64748b">在候选答案中选一个</text>
+<rect x="420" y="238" width="310" height="74" rx="10" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.8"/>
+<text x="575" y="270" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">noul 判断</text>
+<text x="575" y="296" text-anchor="middle" font-size="13" fill="#64748b">判断命题是否成立</text>
+<rect x="750" y="238" width="310" height="74" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.8"/>
+<text x="905" y="270" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">score 评分</text>
+<text x="905" y="296" text-anchor="middle" font-size="13" fill="#64748b">给出有序的评分</text>
+<rect x="90" y="336" width="970" height="104" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="575" y="368" text-anchor="middle" font-size="14.5" fill="#334155">输出是带类型的概率分布：软件直接消费决策与置信度，</text>
+<text x="575" y="396" text-anchor="middle" font-size="14.5" fill="#334155">不经过"生成文本 → 解析 → 校验"管线</text>
+<text x="575" y="424" text-anchor="middle" font-size="13" fill="#94a3b8">类型错误在结构上不可能发生——机制参考：Chinese-Jev 与 TypeSafe Jev 发布口径</text>
+</svg>

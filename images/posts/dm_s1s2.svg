@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 430">
+<defs><marker id="h" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L9 3.5 L0 7 z" fill="#64748b"/></marker></defs>
+<rect width="1150" height="430" fill="white"/>
+<text x="575" y="44" text-anchor="middle" font-size="21" font-weight="bold" fill="#1e293b">两种"思考"：卡尼曼框架下的模型分工</text>
+<rect x="50" y="80" width="500" height="300" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+<text x="300" y="116" text-anchor="middle" font-size="18" font-weight="bold" fill="#1d4ed8">System Two：LLM / 推理模型</text>
+<text x="80" y="146" font-size="13" fill="#94a3b8">输出方式</text>
+<text x="80" y="166" font-size="14.5" fill="#1e293b">生成 token 序列</text>
+<text x="80" y="190" font-size="13" fill="#94a3b8">速度</text>
+<text x="80" y="210" font-size="14.5" fill="#1e293b">慢——每步一次前向</text>
+<text x="80" y="234" font-size="13" fill="#94a3b8">擅长的任务</text>
+<text x="80" y="254" font-size="14.5" fill="#1e293b">开放式写作 · 复杂推理 · 代码</text>
+<text x="80" y="278" font-size="13" fill="#94a3b8">思考是否可见</text>
+<text x="80" y="298" font-size="14.5" fill="#1e293b">可见（CoT 可阅读检查）</text>
+<text x="80" y="322" font-size="13" fill="#94a3b8">成本</text>
+<text x="80" y="342" font-size="14.5" fill="#1e293b">随思考长度线性增长</text>
+<rect x="600" y="80" width="500" height="300" rx="14" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/>
+<text x="850" y="116" text-anchor="middle" font-size="18" font-weight="bold" fill="#713f12">System One：决策模型（Jev 类）</text>
+<text x="630" y="146" font-size="13" fill="#94a3b8">输出方式</text>
+<text x="630" y="166" font-size="14.5" fill="#1e293b">带类型的概率化决策</text>
+<text x="630" y="190" font-size="13" fill="#94a3b8">速度</text>
+<text x="630" y="210" font-size="14.5" fill="#1e293b">快——一次并行前向</text>
+<text x="630" y="234" font-size="13" fill="#94a3b8">擅长的任务</text>
+<text x="630" y="254" font-size="14.5" fill="#1e293b">路由 · 重排序 · 判断 · 评分</text>
+<text x="630" y="278" font-size="13" fill="#94a3b8">思考是否可见</text>
+<text x="630" y="298" font-size="14.5" fill="#1e293b">不可见（隐状态一次成型）</text>
+<text x="630" y="322" font-size="13" fill="#94a3b8">成本</text>
+<text x="630" y="342" font-size="14.5" fill="#1e293b">恒定，与"思考量"无关</text>
+<text x="575" y="412" text-anchor="middle" font-size="14.5" fill="#475569">分工不是替代：System Two 处理开放推理，System One 承接已知任务类型的高频小决策</text>
+</svg>

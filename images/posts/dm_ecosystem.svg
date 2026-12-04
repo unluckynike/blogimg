@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 480">
+<rect width="1150" height="480" fill="white"/>
+<text x="575" y="44" text-anchor="middle" font-size="21" font-weight="bold" fill="#1e293b">三个月的生态扩张：从单一产品到五个方向</text>
+<line x1="80" y1="120" x2="1100" y2="120" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="200" cy="120" r="9" fill="#713f12"/>
+<text x="200" y="70" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">09 月</text>
+<text x="200" y="92" text-anchor="middle" font-size="13.5" fill="#334155">TypeSafe 发布 Jev</text>
+<text x="200" y="112" text-anchor="middle" font-size="12" fill="#64748b">首个 System One 模型</text>
+<text x="200" y="130" text-anchor="middle" font-size="12" fill="#64748b">快两个数量级 · 类型安全</text>
+<circle cx="400" cy="120" r="9" fill="#14532d"/>
+<text x="400" y="160" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">09 月</text>
+<text x="400" y="182" text-anchor="middle" font-size="13.5" fill="#334155">Chinese-Jev</text>
+<text x="400" y="202" text-anchor="middle" font-size="12" fill="#64748b">复旦/NUS：中文任务</text>
+<text x="400" y="220" text-anchor="middle" font-size="12" fill="#64748b">超闭源 Jev 1.24%，20.3× 加速</text>
+<circle cx="600" cy="120" r="9" fill="#1d4ed8"/>
+<text x="600" y="70" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">10 月</text>
+<text x="600" y="92" text-anchor="middle" font-size="13.5" fill="#334155">GraphDecisionBench</text>
+<text x="600" y="112" text-anchor="middle" font-size="12" fill="#64748b">图任务上的 System One 基准</text>
+<circle cx="800" cy="120" r="9" fill="#1d4ed8"/>
+<text x="800" y="160" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">10 月</text>
+<text x="800" y="182" text-anchor="middle" font-size="13.5" fill="#334155">重排序 = System One</text>
+<text x="800" y="202" text-anchor="middle" font-size="12" fill="#64748b">论证多模态重排序本质是决策</text>
+<circle cx="1000" cy="120" r="9" fill="#7f1d1d"/>
+<text x="1000" y="70" text-anchor="middle" font-size="14" font-weight="bold" fill="#1e293b">10 月</text>
+<text x="1000" y="92" text-anchor="middle" font-size="13.5" fill="#334155">VX-One</text>
+<text x="1000" y="112" text-anchor="middle" font-size="12" fill="#64748b">安全围栏的校准决策头</text>
+<rect x="150" y="250" width="850" height="130" rx="12" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+<text x="575" y="286" text-anchor="middle" font-size="16" font-weight="bold" fill="#14532d">11 月：Jeveration——System One 模型开始"生成"</text>
+<text x="575" y="314" text-anchor="middle" font-size="13.5" fill="#334155">冻结 VLM + LoRA，把文生图当作"一次带类型的前向决策"：512px 出图 78ms，比既有统一模型快 122×</text>
+<text x="575" y="340" text-anchor="middle" font-size="13.5" fill="#334155">同一 checkpoint 覆盖文生图、图生图、稠密预测——决策范式的边界被推出生成领域</text>
+<text x="575" y="390" text-anchor="middle" font-size="14.5" fill="#475569">语言、模态、任务、安全四个扩展面同期被占位；AgentDoG 家族的 Jev 变体说明 Jev 已被当作品类名使用</text>
+</svg>
